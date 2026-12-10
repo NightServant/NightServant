@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="708" viewBox="0 0 1000 708" role="img" aria-label="@NightServant GitHub activity: 882 contributions in the past year, current streak 6 days (longest 6), 728 commits, 159 pull requests, active on 86 days, top language TypeScript" font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
-<title>@NightServant GitHub activity: 882 contributions in the past year, current streak 6 days (longest 6), 728 commits, 159 pull requests, active on 86 days, top language TypeScript</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="708" viewBox="0 0 1000 708" role="img" aria-label="@NightServant GitHub activity: 882 contributions in the past year, current streak 0 days (longest 6), 728 commits, 159 pull requests, active on 86 days, top language TypeScript" font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
+<title>@NightServant GitHub activity: 882 contributions in the past year, current streak 0 days (longest 6), 728 commits, 159 pull requests, active on 86 days, top language TypeScript</title>
 <rect width="1000" height="708" rx="16" fill="#f5f5f5"/>
 <g data-od-id="repo-header">
 <text x="24.0" y="44.0" font-size="20" font-weight="600" fill="#0a0a0a" text-anchor="start" >@NightServant</text>
 <text x="24.0" y="66.0" font-size="13" font-weight="400" fill="#525252" text-anchor="start" >12 public repositories · 11 followers · 20 following</text>
-<rect x="827.0" y="30.0" width="149" height="20" rx="10" fill="#f0f0f0"/><text x="901.5" y="44.0" font-size="11" font-weight="500" fill="#262626" text-anchor="middle" >Updated Dec 9, 2026</text>
+<rect x="820.0" y="30.0" width="156" height="20" rx="10" fill="#f0f0f0"/><text x="898.0" y="44.0" font-size="11" font-weight="500" fill="#262626" text-anchor="middle" >Updated Dec 10, 2026</text>
 </g>
 <g data-od-id="kpi-strip">
 <rect x="24.0" y="88.0" width="180.8" height="92" rx="12" fill="#ffffff" stroke="#e5e5e5"/>
@@ -13,7 +13,7 @@
 <text x="40.0" y="168.0" font-size="12" font-weight="400" fill="#525252" text-anchor="start" >past year</text>
 <rect x="216.8" y="88.0" width="180.8" height="92" rx="12" fill="#ffffff" stroke="#e5e5e5"/>
 <text x="232.8" y="112.0" font-size="11" font-weight="600" fill="#8a8a8a" text-anchor="start" letter-spacing="0.6">CURRENT STREAK</text>
-<text x="232.8" y="146.0" font-size="28" font-weight="600" fill="#0a0a0a" text-anchor="start" >6 d</text>
+<text x="232.8" y="146.0" font-size="28" font-weight="600" fill="#0a0a0a" text-anchor="start" >0 d</text>
 <text x="232.8" y="168.0" font-size="12" font-weight="400" fill="#525252" text-anchor="start" >longest 6 d</text>
 <rect x="409.6" y="88.0" width="180.8" height="92" rx="12" fill="#ffffff" stroke="#e5e5e5"/>
 <text x="425.6" y="112.0" font-size="11" font-weight="600" fill="#8a8a8a" text-anchor="start" letter-spacing="0.6">COMMITS</text>
@@ -142,7 +142,7 @@
 <text x="44.0" y="615.0" font-size="13" font-weight="500" fill="#0a0a0a" text-anchor="start" >bookflix</text>
 <rect x="334.0" y="600.0" width="37" height="20" rx="10" fill="#f0f0f0"/><text x="352.5" y="614.0" font-size="11" font-weight="500" fill="#262626" text-anchor="middle" >PHP</text>
 <text x="528.0" y="615.0" font-size="13" font-weight="400" fill="#0a0a0a" text-anchor="end" >53</text>
-<text x="628.0" y="615.0" font-size="13" font-weight="400" fill="#525252" text-anchor="end" >Dec 8, 2026</text>
+<text x="628.0" y="615.0" font-size="13" font-weight="400" fill="#525252" text-anchor="end" >Dec 10, 2026</text>
 <line x1="44.0" y1="626.0" x2="628.0" y2="626.0" stroke="#e5e5e5"/>
 <text x="44.0" y="647.0" font-size="13" font-weight="500" fill="#0a0a0a" text-anchor="start" >Smart-HRMS</text>
 <rect x="334.0" y="632.0" width="86" height="20" rx="10" fill="#f0f0f0"/><text x="377.0" y="646.0" font-size="11" font-weight="500" fill="#262626" text-anchor="middle" >TypeScript</text>
@@ -182,5 +182,5 @@
 <rect x="722.0" y="629.0" width="94.7" height="8" rx="4" fill="#8a8a8a"/>
 <text x="956.0" y="638.0" font-size="12" font-weight="400" fill="#525252" text-anchor="end" >88</text>
 </g>
-<text x="24.0" y="690.0" font-size="11" font-weight="400" fill="#8a8a8a" text-anchor="start" data-od-id="provenance">Source: GitHub GraphQL API · public data only · generated 2026-12-09 16:48 UTC by .github/workflows/dashboard.yml</text>
+<text x="24.0" y="690.0" font-size="11" font-weight="400" fill="#8a8a8a" text-anchor="start" data-od-id="provenance">Source: GitHub GraphQL API · public data only · generated 2026-12-10 18:16 UTC by .github/workflows/dashboard.yml</text>
 </svg>
